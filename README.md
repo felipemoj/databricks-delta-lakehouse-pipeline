@@ -73,6 +73,8 @@ The project demonstrates several Delta Lake and Databricks capabilities:
 
 ## Project Results
 
+**Scope:** This project demonstrates incremental ingestion, CDC and historical tracking using 850 synthetic order records. It is separate from the batch Spark project and is not a large-scale benchmark.
+
 - Three simulated ingestion batches.
 - 850 synthetic order records generated.
 - Incremental data processing with CDC.
@@ -189,6 +191,8 @@ O projeto demonstra funcionalidades de governança e otimização no Databricks:
 
 ## Resultados do Projeto
 
+**Escopo:** Este projeto demonstra ingestão incremental, CDC e histórico com 850 registros sintéticos de pedidos. É distinto do projeto Spark em lote e não constitui um benchmark de grande escala.
+
 - Simulação de três lotes de ingestão.
 - Geração de 850 registros sintéticos de pedidos.
 - Processamento incremental com CDC.
@@ -242,6 +246,6 @@ O projeto requer um workspace Databricks com suporte a Delta Lake, Unity Catalog
 Computer Science Graduate | Data Engineering Postgraduate Student
 
 - LinkedIn: https://linkedin.com/in/felipemoj
-- GitHub: https://github.com/FelipeJunior20
+- GitHub: https://github.com/felipemoj
 
 Academic project developed at Instituto Infnet.
